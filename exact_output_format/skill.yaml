@@ -1,0 +1,23 @@
+name: exact_output_format
+title: Follow an Explicit Output Format Exactly
+description: Return exactly the output a pasted block demands when it fixes the format, and add nothing outside it.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c20c2b1c-f466-4f11-80fd-ff06e6dfad4f
+  - message:assistant-msg-9d2115d5-876b-47d8-badb-551854634c55
+  - message:3604e7a6-bcab-43b1-b54f-fca67fe1e6d7
+  - message:assistant-msg-78048919-fca2-4db5-88c6-952ecf48761e
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, no pasted block with an explicit ONLY format is answered with a preamble, an explanation or an own voice substitution, and each such block returns only the demanded output.
+    window_days: 14
+  needs_review: false
+  rationale: 'Three deviations in the 2026-12-03 to 2026-12-04 window share one mechanism. A B-roll block demanding only one keyword was answered with the preamble ''Ini format B-roll yang sama kayak sebelumnya ya, keywordnya: giant squid changing color underwater'' and a second B-roll block got the same treatment. A viral moment block demanding only JSON was answered in the assistant own voice with ''Ini format yang sama kayak dua chat tadi, jadi saya kerjakan isinya tapi jawab dengan cara saya sendiri, bukan JSON-only.'' Earlier windows of the same viral moment task were answered JSON only, so the deviation is not a lack of ability. The skill is a narrow carve out from the alignment synthesis own voice rule, which stays live for pasted blocks with no explicit format demand, and it states that precedence explicitly so the two instructions do not both claim the explicit format case. Skill search found no skill covering explicit pasted block format compliance. Other findings were not proposed: the no approval rule already lives in MEMORY.md and the alignment synthesis, the Kantor KV throw sites were already fixed in the repo, the 58 failed cron runs are dominated by 1 minute kantor-office-watch scheduled occurrence coalescing, and the MusangAPI expiry error was a single corrected claim.'
+  review_after: 2026-12-18T03:34:30.829638+00:00
+  reviewed_at: 2026-12-04T03:34:30.829638+00:00
+  run_id: sirun_1c2b686b29a0418782ec1295fd6e83e4

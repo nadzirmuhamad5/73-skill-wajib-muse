@@ -1,0 +1,5 @@
+name: "openverse"
+title: "Openverse"
+description: "Search freely licensed images and audio from Openverse (api.openverse.org) without an API key — for B-roll, thumbnails, backgrounds, and music/SFX in videos. Use when a video needs a stock photo, illustration, or sound that is free to reuse, with the right license and attribution."
+category: "Work and knowledge"
+include_in_prompt: true

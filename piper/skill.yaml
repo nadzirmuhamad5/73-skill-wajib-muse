@@ -1,0 +1,5 @@
+name: "piper"
+title: "Piper Offline TTS"
+description: "Offline neural text-to-speech with Piper — a fallback narrator for Viralin when edge-tts is blocked or unavailable. Install the binary, pick a voice model, synthesize WAV from text."
+category: "Work and knowledge"
+include_in_prompt: true

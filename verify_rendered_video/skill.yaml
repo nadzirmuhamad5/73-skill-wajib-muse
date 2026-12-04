@@ -1,0 +1,32 @@
+name: verify_rendered_video
+title: Verify the Rendered Video
+description: Check a rendered video against its reference and its brief by inspecting the actual output file, frames and audio before claiming a feature is live or a style is matched.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 4a63d48b
+  - 7f47b884
+  - 2a7da49a
+  - 2f3b49b5
+  - 0019de32
+  - 56be0114
+  - 8449c443
+  - db6990c3
+  - a3dccfd2
+  - 7bad3da8
+  - 435681ff
+  - 085b05f7
+  - a6306222
+  - c290e09f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: 'In the 14 days after install, no video-production run repeats the pattern: no user correction that a claimed-live feature was inactive, that audio was misreported from browser playback, or that a per-clip feature was checked on one clip only, and verification steps are visible in video work.'
+    window_days: 14
+  needs_review: false
+  rationale: 'The window shows one recurring mechanism in four forms: asserting a result from the build, the deploy or browser playback instead of inspecting the rendered artifact. The assistant told the user the Issei Shorts youtube.com/shorts/gDae4pTN-7E had no music (message 4a63d48b) and the user corrected it (7f47b884), because browser playback misses quiet music mixed under narration. The Issei intro was built and deployed but never actually active until fix c33128e because api/jobs discarded the intro flag, discovered only when checking job db6990c3 (2f3b49b5). One shared intro video was prepended to every klip-ai clip until the user asked why (0019de32), and the same one-shape assumption recurred in konten-tempel until the user corrected the mixed backgrounds (8449c443) and the white-outline cutout intro (56be0114). The silent B-roll keyword fallback turned narration into a search query and produced talking-head footage with burnt-in text in job 435681ff. Each specific code bug was already fixed in the repo, so no code change is proposed; what is missing is the reusable verification method. Existing skills do not cover it: ponytail covers smallest-change coding discipline, hyperframes covers only the HyperFrames renderer, and the reference-first rule in AGENTS.md covers before building, not after rendering. This skill closes the after-rendering gap.'
+  review_after: 2026-12-14T04:22:20.869155+00:00
+  reviewed_at: 2026-11-30T04:22:20.869155+00:00
+  run_id: sirun_ba4481ad37cc40feab2107340c754211

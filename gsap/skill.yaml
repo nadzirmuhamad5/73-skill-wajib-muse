@@ -1,0 +1,5 @@
+name: "gsap"
+title: "GSAP Animation"
+description: "Animate HTML/DOM elements with GSAP timelines — for HyperFrames video work, web UI motion, and any place where Remotion's frame-based animation is not the right tool."
+category: "Work and knowledge"
+include_in_prompt: true

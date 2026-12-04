@@ -1,0 +1,5 @@
+name: "remotion-new-markup"
+title: "Remotion New Markup"
+description: "Write or refactor editable Remotion markup with appropriate tracks, shared timing boundaries, and connected compositions."
+category: "Work and knowledge"
+include_in_prompt: true
