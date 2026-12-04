@@ -1,0 +1,5 @@
+name: "muse-video-prompt-skill"
+title: "Muse Video Prompt Skill"
+description: "Prompt engineering workflow for Muse built-in video generation: six-part prompt templates, multi-segment stitching, frame verification. (Built-in video generation is region-blocked for this account, so use the prompt, stitching and verification workflow; the generation step itself cannot run here.)"
+category: "Work and knowledge"
+include_in_prompt: true

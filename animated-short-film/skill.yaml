@@ -1,0 +1,5 @@
+name: "animated-short-film"
+title: "Animated Short Film"
+description: "End-to-end animated short film production: character sheets, story bible, keyframes, mega prompts, narration, ffmpeg assembly. The video generation step uses Muse built-in video (region-blocked here), so for Viralin produce keyframes as images and animate them with HyperFrames/Remotion instead."
+category: "Work and knowledge"
+include_in_prompt: true

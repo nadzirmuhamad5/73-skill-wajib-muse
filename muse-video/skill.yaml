@@ -1,0 +1,5 @@
+name: "muse-video"
+title: "Muse Video"
+description: "Virtual film-crew engine for video pre-production: script, storyboard, art direction, prompts and model call instructions via a 6-role crew (director, writer, cinematographer, art director, VFX, sound) and a 38-case library. Does not render video; output feeds downstream tools like HyperFrames (Viralin), ComfyUI, Kling or Seedance."
+category: "Work and knowledge"
+include_in_prompt: true
