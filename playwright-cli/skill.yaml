@@ -1,0 +1,6 @@
+name: playwright-cli
+title: ARTEX playwright-cli
+description: Automate browser interactions, test web pages and work with Playwright
+  tests.
+category: Work and knowledge
+include_in_prompt: false

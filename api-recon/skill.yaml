@@ -1,0 +1,5 @@
+name: api-recon
+title: ARTEX api-recon
+description: Invoke this skill when collecting a website's API endpoints.
+category: Work and knowledge
+include_in_prompt: false
